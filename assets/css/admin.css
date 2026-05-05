@@ -1,0 +1,19 @@
+.sidebar {
+    min-height: 100vh;
+    background-color: #0A1D4D !important;
+}
+.sidebar .nav-link {
+    color: #fff !important;
+    padding: 10px 15px;
+    margin: 5px 0;
+    border-radius: 5px;
+    transition: all 0.3s;
+}
+.sidebar .nav-link:hover {
+    background-color: #C8A74E;
+    color: #0A1D4D !important;
+}
+.table-primary {
+    background-color: #0A1D4D !important;
+    color: white;
+}

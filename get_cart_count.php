@@ -1,0 +1,8 @@
+<?php
+// get_cart_count.php
+session_start();
+header('Content-Type: application/json');
+
+$count = isset($_SESSION['cart']) ? array_sum($_SESSION['cart']) : 0;
+echo json_encode(['count' => $count]);
+?>

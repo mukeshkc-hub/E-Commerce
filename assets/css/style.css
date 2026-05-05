@@ -1,0 +1,555 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Brand Colors */
+:root {
+    --navy: #0A1D4D;
+    --gold: #C8A74E;
+    --silver: #E0E0E0;
+    --white: #FFFFFF;
+}
+
+/* Navigation */
+.navbar {
+    background-color: var(--white) !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.navbar-brand {
+    color: var(--navy) !important;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: var(--navy) !important;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--gold) !important;
+}
+
+.nav-link.active {
+    color: var(--gold) !important;
+    border-bottom: 2px solid var(--gold);
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, var(--navy) 0%, #1e3a8a 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    animation: fadeInUp 0.8s ease;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    animation: fadeInUp 0.8s ease 0.2s both;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--navy);
+    border-color: var(--navy);
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0c2a6b;
+    border-color: #0c2a6b;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.btn-warning {
+    background-color: var(--gold);
+    border-color: var(--gold);
+    color: var(--navy);
+    font-weight: bold;
+}
+
+.btn-warning:hover {
+    background-color: #b8963a;
+    border-color: #b8963a;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Cards */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card-img-top {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+/* Course Cards */
+.course-card {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.course-card .card-body {
+    padding: 1.5rem;
+}
+
+/* Testimonials */
+.testimonial-card {
+    border-left: 4px solid var(--gold);
+    background-color: #f8f9fa;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Forms */
+.form-control:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 0.2rem rgba(200, 167, 78, 0.25);
+}
+
+/* Footer */
+footer {
+    background-color: var(--navy) !important;
+    color: var(--white);
+    margin-top: 50px;
+}
+
+footer a {
+    color: var(--gold);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: var(--white);
+}
+
+/* WhatsApp Float Button */
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25d366;
+    color: white;
+    border-radius: 50px;
+    padding: 12px 18px;
+    font-size: 28px;
+    z-index: 1000;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    background-color: #128C7E;
+    color: white;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+    
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+}
+
+/* Utility Classes */
+.text-gold {
+    color: var(--gold);
+}
+
+.bg-gold {
+    background-color: var(--gold);
+}
+
+.border-gold {
+    border-color: var(--gold) !important;
+}
+
+/* Loading Spinner */
+.spinner {
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid var(--gold);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Table Styles */
+.table-primary {
+    background-color: var(--navy) !important;
+    color: white;
+}
+
+/* Alert Styles */
+.alert-success {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+/* --- Sticky Navbar Scroll Effect - START --- */
+/* This CSS does not affect any other element on the page */
+
+.navbar {
+    transition: all 0.3s ease-in-out;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    background-color: rgba(255, 255, 255, 0.96) !important; /* Slightly transparent white for initial look */
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* Style for the navbar when the page is scrolled */
+.navbar-scrolled {
+    padding-top: 0.3rem !important;
+    padding-bottom: 0.3rem !important;
+    background-color: #0A1D4D !important; /* Your solid brand navy color */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Change logo size on scroll */
+.navbar-scrolled .navbar-brand img {
+    height: 40px !important; /* Smaller logo */
+    transition: height 0.3s ease;
+}
+
+/* Change nav link colors on scroll for better contrast */
+.navbar-scrolled .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.navbar-scrolled .navbar-nav .nav-link:hover {
+    color: #C8A74E !important;
+}
+
+/* Change the "Apply Now" / CTA button style on scroll if you have one */
+.navbar-scrolled .btn-apply {
+    background-color: #C8A74E;
+    border-color: #C8A74E;
+    color: #0A1D4D;
+}
+.navbar-scrolled .btn-apply:hover {
+    background-color: transparent;
+    color: #C8A74E;
+    border-color: #C8A74E;
+}
+
+/* Default gold button (if you use .btn-gold) */
+.btn-gold {
+    background-color: #C8A74E;
+    color: #0A1D4D;
+    border: 1px solid #C8A74E;
+}
+.btn-gold:hover {
+    background-color: transparent;
+    color: #C8A74E;
+}
+/* --- Sticky Navbar Scroll Effect - END --- */
+
+/* ============================================ */
+/* TOP HEADER BAR STYLES */
+/* ============================================ */
+.top-header-bar {
+    background-color: #0A1D4D;
+    color: #fff;
+    padding: 8px 0;
+    font-size: 13px;
+    border-bottom: 1px solid rgba(200, 167, 78, 0.3);
+}
+
+.top-header-info a {
+    color: #fff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.top-header-info a:hover {
+    color: #C8A74E;
+}
+
+.top-header-info span {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.top-header-info i {
+    margin-right: 6px;
+    color: #C8A74E;
+}
+
+.top-header-social a {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    border-radius: 50%;
+    font-size: 13px;
+    transition: all 0.3s ease;
+}
+
+.top-header-social a:hover {
+    background-color: #C8A74E;
+    color: #0A1D4D;
+    transform: translateY(-2px);
+}
+
+/* ============================================ */
+/* MAIN NAVIGATION BAR STYLES */
+/* ============================================ */
+.main-navbar {
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    padding: 12px 0;
+    transition: all 0.3s ease;
+}
+
+/* ============================================ */
+/* LOGO STYLES - FIXED SIZE */
+/* ============================================ */
+.logo-img {
+    height: 50px !important;
+    width: auto !important;
+    max-width: 200px !important;
+    object-fit: contain;
+    transition: all 0.3s ease;
+}
+
+/* When navbar is scrolled - logo gets smaller */
+.main-navbar.navbar-scrolled .logo-img {
+    height: 40px !important;
+    max-width: 160px !important;
+}
+
+.logo-text {
+    line-height: 1.2;
+}
+
+.logo-main {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0A1D4D;
+    display: block;
+}
+
+.logo-sub {
+    font-size: 10px;
+    color: #C8A74E;
+    letter-spacing: 1px;
+}
+
+/* When navbar is scrolled - text logo gets smaller */
+.main-navbar.navbar-scrolled .logo-main {
+    font-size: 20px;
+}
+
+.main-navbar.navbar-scrolled .logo-sub {
+    font-size: 9px;
+}
+
+/* Navigation Links */
+.main-navbar .navbar-nav .nav-link {
+    color: #0A1D4D;
+    font-weight: 500;
+    padding: 8px 16px;
+    transition: all 0.3s ease;
+    font-size: 15px;
+}
+
+.main-navbar .navbar-nav .nav-link:hover,
+.main-navbar .navbar-nav .nav-link.active {
+    color: #C8A74E;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.dropdown-item {
+    padding: 8px 20px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.dropdown-item:hover {
+    background-color: #C8A74E;
+    color: #0A1D4D;
+    padding-left: 25px;
+}
+
+/* CTA Button */
+.btn-enroll {
+    background-color: #C8A74E;
+    color: #0A1D4D;
+    font-weight: 600;
+    padding: 8px 24px;
+    border: 2px solid #C8A74E;
+    transition: all 0.3s ease;
+}
+
+.btn-enroll:hover {
+    background-color: transparent;
+    color: #C8A74E;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-enroll i {
+    margin-right: 8px;
+}
+
+/* ============================================ */
+/* STICKY SCROLL EFFECT */
+/* ============================================ */
+.main-navbar.navbar-scrolled {
+    padding: 5px 0;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    background-color: #0A1D4D !important;
+}
+
+.main-navbar.navbar-scrolled .logo-img {
+    height: 40px;
+}
+
+.main-navbar.navbar-scrolled .logo-main {
+    color: #fff;
+    font-size: 22px;
+}
+
+.main-navbar.navbar-scrolled .logo-sub {
+    color: #C8A74E;
+}
+
+.main-navbar.navbar-scrolled .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.main-navbar.navbar-scrolled .navbar-nav .nav-link:hover,
+.main-navbar.navbar-scrolled .navbar-nav .nav-link.active {
+    color: #C8A74E;
+}
+
+.main-navbar.navbar-scrolled .btn-enroll {
+    background-color: #C8A74E;
+    color: #0A1D4D;
+}
+
+.main-navbar.navbar-scrolled .btn-enroll:hover {
+    background-color: transparent;
+    color: #C8A74E;
+    border-color: #C8A74E;
+}
+
+/* ============================================ */
+/* RESPONSIVE STYLES */
+/* ============================================ */
+@media (max-width: 768px) {
+    .top-header-bar {
+        display: none;
+    }
+    
+    .main-navbar {
+        padding: 8px 0;
+    }
+    
+    .logo-img {
+        height: 40px;
+    }
+    
+    .logo-main {
+        font-size: 20px;
+    }
+    
+    .btn-enroll {
+        padding: 6px 18px;
+        font-size: 14px;
+        margin-top: 10px;
+    }
+    
+    .main-navbar .navbar-nav {
+        text-align: center;
+        padding: 15px 0;
+    }
+    
+    .dropdown-menu {
+        text-align: center;
+        background-color: transparent;
+        box-shadow: none;
+    }
+    
+    .dropdown-item:hover {
+        background-color: transparent;
+        color: #C8A74E;
+    }
+}
